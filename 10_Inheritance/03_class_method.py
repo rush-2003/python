@@ -13,9 +13,13 @@ e.show()
 class Employee:
     a = 1
     @classmethod
-    def show(cls):
+    def show1(cls):
         print(f"value of a is {cls.a}")
+    
+    def show2(self):
+        print(f"value of a is {self.a}")
         
 e1 = Employee()
 e1.a = 45
-e1.show()
+e1.show1()
+e1.show2()

@@ -30,3 +30,11 @@ var3 = open('08_File_IO/data.txt', 'a')
 strg = "\nRudalph is a good coder"
 var3.write(strg)
 var3.close()
+
+
+# r	Read
+# w	Write (overwrites existing content)
+# a	Append
+# r+	Read and write
+# w+	Read and write (truncates existing content)
+# a+	Read and append

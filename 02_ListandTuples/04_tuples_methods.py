@@ -8,3 +8,6 @@ print(count)
 
 index = a.index(7)
 print(index)
+
+# Directly add and removing the elements is not possible
+# We first convert the tuple to list, update it and convert it back to tuple

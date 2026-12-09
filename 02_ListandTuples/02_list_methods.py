@@ -27,3 +27,6 @@ x=numbers.remove(10)
 print(x)
 print(numbers)
 
+# Functions: Sort, Sorted, Reverse
+# Also check lambda functions
+

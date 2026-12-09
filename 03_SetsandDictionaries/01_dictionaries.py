@@ -25,3 +25,11 @@ marks1 = {
     "list" : [1,2,3,4]
 }
 print(marks["list"][0])
+
+
+# What are hashmaps (dicts) / hashsets (set)
+# What are hash functions and hash tables
+# Why time complexity of searching, inserting, deleting is O(1)
+# What are collosions
+# What happens when collosion occurs (How do python handles collosion)
+# How to avoid collosion

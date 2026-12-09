@@ -15,3 +15,5 @@ print(s)
 
 # s.clear()
 # print(s)
+
+# Learn about remove(), discard(), pop()
