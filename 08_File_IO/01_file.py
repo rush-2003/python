@@ -35,6 +35,6 @@ var3.close()
 # r	Read
 # w	Write (overwrites existing content)
 # a	Append
-# r+	Read and write
+# r+	Read and write (Writing starts from cursor pointer, might overwrite on existing content)
 # w+	Read and write (truncates existing content)
 # a+	Read and append
