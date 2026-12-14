@@ -1,0 +1,42 @@
+1. Arrays
+    |- 1D Arrays
+    |- 2D Arrays (Matrix)
+
+2. Strings 
+
+3. Stack
+    |- Monotonic Stack
+        |- Increasing
+        |- Decreasing
+
+4. Queue
+    |- Linear
+    |- Circular
+    |- Double Ended
+    |- Priority 
+
+5. Linked List
+    |- Singly
+    |- Doubly
+    |- Circular
+    |- Doubly Circular
+
+6. Hashmap / Hashset
+
+7. Trees
+    |- General Tree 
+    |- Binary Tree 
+    |- Binary Search Tree 
+    |- AVL
+    |- B+ 
+    |- Red-Black
+
+8. Graphs
+
+9. Heap / Priority Queue
+    |- Min Heap
+    |- Max Heap
+
+10. Trie
+    |- Standard Trie (Prefix Trie)
+    |- Compressed Trie (Radix Trie)

@@ -29,5 +29,3 @@ while start <= end:
             end = mid - 2
         else:
             start = mid + 2
-
-

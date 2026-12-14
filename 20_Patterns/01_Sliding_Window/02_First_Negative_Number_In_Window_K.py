@@ -38,21 +38,20 @@ i, j = 0, 0
 
 while j < len(arr):
     if arr[j] < 0:
-        negativeElements.append(arr[j])
-    
+        negativeElements.append(j)
+
     if j < k-1:
         j += 1
     else:
         if neg < len(negativeElements):
-            ans.append(negativeElements[neg])
+            ans.append(arr[negativeElements[neg]])
         else:
             ans.append(0)
-        
-        if neg < len(negativeElements)  and arr[i] == negativeElements[neg]:
+
+        if neg < len(negativeElements) and negativeElements[neg] == i:
             neg += 1
-        
+
         i += 1
         j += 1
-        
-print(negativeElements)
+
 print(ans)
